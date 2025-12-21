@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokopea 2025 Best Vid</title>
+    <link rel="stylesheet" href="../../assets/common.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        /* Tab system CSS */
+        .tabs {
+            display: flex;
+            gap: 12px;
+            margin: 32px 0 24px 0;
+            border-bottom: 2px solid #e6e6e6;
+        }
+
+        .tabs .tab {
+            padding: 12px 24px;
+            border: 1px solid #ddd;
+            background: #f5f4fb;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 8px 8px 0 0;
+            transition: all 0.3s ease;
+            position: relative;
+            bottom: -2px;
+            color: #252525;
+            opacity: 0.75;
+        }
+
+        /* Emphasize main tab (first child) */
+        .tabs .tab:first-child {
+            font-size: 1.2rem;
+            padding: 16px 36px;
+            font-weight: bold;
+        }
+
+        /* Active tab - clear visual indication */
+        .tabs .tab-active {
+            background: white !important;
+            border: 2px solid #79a755 !important;
+            border-bottom: 4px solid #79a755 !important;
+            box-shadow: 0 -2px 8px rgba(121, 167, 85, 0.2);
+            transform: translateY(-2px);
+            opacity: 1 !important;
+        }
+
+        /* Inactive tab hover - clickable indication */
+        .tabs .tab:not(.tab-active):hover {
+            opacity: 1;
+            background: #e8f5e9;
+            border-color: #79a755;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content-active {
+            display: block;
+        }
+
+        /* Responsive design */
+        @media(max-width: 720px) {
+            .tabs {
+                justify-content: space-between;
+            }
+
+            .tabs .tab {
+                flex: 1;
+                min-width: 0;
+                padding: 12px 8px;
+                font-size: 0.85rem;
+                line-height: 1.3;
+            }
+
+            .tabs .tab:first-child {
+                font-size: 0.95rem;
+                padding: 12px 8px;
+            }
+        }
+
+        @media(max-width: 460px) {
+            .tabs .tab {
+                font-size: 0.8rem;
+                padding: 10px 6px;
+            }
+
+            .tabs .tab:first-child {
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>2025ぽこピーベスト動画・サムネとは？🍃🥜</h1>
+
+        <!-- Tab buttons -->
+        <div class="tabs">
+            <button class="tab tab-active" data-tab="main">ぽんぽこちゃんねる</button>
+            <button class="tab tab-secondary" data-tab="dreaming">ぽこピーのゆめうつつ</button>
+        </div>
+
+        <!-- Main channel content -->
+        <div id="main-content" class="tab-content tab-content-active">
+            <div class="description">
+                <p>
+                    こちらは <a href="https://www.youtube.com/@pokopea" target="_blank" class="channel">ぽんぽこちゃんねる</a> にて募集のあった
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfadUOZBXM3JTvkErdHTF5CS1m8etr2ugeSJMGzpHgw9eZ5cg/viewform" target="_blank" class="form">こちらのフォーム</a>
+                    に回答することをサポートするための、動画一覧ページです。
+                </p>
+                <p>
+                    2025年1月1日 から 2025年12月25日までに、同チャンネルに公開された動画と生放送を公開日が新しい順に並べています。 <br>
+                </p>
+                <p>応募締切は <strong><a href="https://x.com/ponpokoka/status/2002361380230598662?s=20" target="_blank">詳細はこちら</a> </strong><br></p>
+                <div class="spacer"></div>
+                <hr>
+                <div class="spacer"></div>
+                <p class="small">※ ルールの詳細はアンケートフォームの説明欄をご覧ください</p>
+                <p class="small">※ 誤りを見つけたり、いい感じにするアイデアがある場合は twitter: <a href="https://twitter.com/maskedikura" target="_blank">@maskedikura</a> または、 <a href="https://github.com/vsanna/bestvideo" target="_blank">vsanna/bestvideo</a> にまでお知らせください :)</p>
+                <p class="small">※ このページ上の全ての画像著作権は <a href="https://www.youtube.com/@pokopea" target="_blank" class="channel">ぽんぽこちゃんねる</a> に帰属します。</p>
+                <p class="small">※ Thank you for all your help! 👉 <a href="../../contributors.html" class="channel">contributors</a></p>
+            </div>
+
+            <div class="cards" id="main-cards"></div>
+        </div>
+
+        <!-- @pokopeadreaming content -->
+        <div id="dreaming-content" class="tab-content">
+            <div class="description">
+                <p>こちらは <a href="https://www.youtube.com/@pokopeadreaming" target="_blank" class="channel">ぽこピーのゆめうつつ</a> チャンネルの動画一覧です。</p>
+                <p>ぽこピーのゆめうつつのエピソードを探している方はこちらをご覧ください。</p>
+
+                <div class="notice-section" style="background: #fffbf0; padding: 16px; border-radius: 6px; margin: 20px 0;">
+                    <blockquote style="border-left: 3px solid #c39e15; padding-left: 16px; margin: 12px 0; font-style: italic;">
+                        <p>「お気に入りのぽこピーのゆめうつつのエピソードは？」</p>
+                        <p class="small">※必須じゃないです</p>
+                        <p class="small">※覚えてるエピソードがあればわかる要素で書いてください！</p>
+                        <p class="small">例：運転中のカメムシの話</p>
+                    </blockquote>
+                    <p style="margin-top: 12px;">とのことです 🥂</p>
+                </div>
+
+                <div class="spacer"></div>
+                <hr>
+                <div class="spacer"></div>
+                <p class="small">※ このページはファンの有志によって作成された、ベスト動画アンケート回答支援ツールです。</p>
+                <p class="small">※ このページ上の全ての画像著作権は <a href="https://www.youtube.com/@pokopeadreaming" target="_blank" class="channel">@pokopeadreaming</a> に帰属します。</p>
+            </div>
+
+            <div class="cards" id="dreaming-cards"></div>
+        </div>
+    </div>
+
+    <script src="../../assets/common.js"></script>
+    <script>
+    const mainData = [
+        {
+            "title": "【大流行】コンビニで買える『麻辣湯』って結局どれが１番おいしいの？【麻辣湯-1グランプリ】",
+            "video": "https://www.youtube.com/watch?v=c2gx6SJKljM",
+            "publishedAt": "2025-12-21T03:57:41Z",
+            "image": "https://i.ytimg.com/vi/c2gx6SJKljM/hqdefault.jpg"
+        },
+        {
+            "title": "【告知あり】寒くなってきたー。もうすぐクリスマスー。今年も残すはあと１０日ー。",
+            "video": "https://www.youtube.com/watch?v=BHBbF36YUlQ",
+            "publishedAt": "2025-12-20T12:51:49Z",
+            "image": "https://i.ytimg.com/vi/BHBbF36YUlQ/hqdefault.jpg"
+        },
+        {
+            "title": "【大告知】あの超有名ゲームにぽこピーが登場します！！！！",
+            "video": "https://www.youtube.com/watch?v=3oNsShLXIxQ",
+            "publishedAt": "2025-12-19T10:00:06Z",
+            "image": "https://i.ytimg.com/vi/3oNsShLXIxQ/hqdefault.jpg"
+        },
+        {
+            "title": "【わァ…】セブイレ『ちいかわ鬼辛カレー』が激辛すぎてヤバいらしい！？萌え声VTuberが挑みます！！！",
+            "video": "https://www.youtube.com/watch?v=ahQsKDfspEw",
+            "publishedAt": "2025-12-12T17:43:44Z",
+            "image": "https://i.ytimg.com/vi/ahQsKDfspEw/hqdefault.jpg"
+        },
+        {
+            "title": "【一人旅】24時間滞在！？弾丸でホーチミンへ行ったらグルメ・買い物・マッサージで天国過ぎました！！！【1泊2日 ベトナム Vlog】",
+            "video": "https://www.youtube.com/watch?v=OYDyLvNdOog",
+            "publishedAt": "2025-12-10T19:16:38Z",
+            "image": "https://i.ytimg.com/vi/OYDyLvNdOog/hqdefault.jpg"
+        },
+        {
+            "title": "人生を賭けたライブの直後に相方にいきなりパスポート渡したらどこへ行くのか？",
+            "video": "https://www.youtube.com/watch?v=hltE3XtPHxM",
+            "publishedAt": "2025-12-04T17:13:34Z",
+            "image": "https://i.ytimg.com/vi/hltE3XtPHxM/hqdefault.jpg"
+        },
+        {
+            "title": "【大調査】VTuberってブラックフライデーで何買ってるの？",
+            "video": "https://www.youtube.com/watch?v=wKcnrzC2Tlo",
+            "publishedAt": "2025-11-29T18:11:02Z",
+            "image": "https://i.ytimg.com/vi/wKcnrzC2Tlo/hqdefault.jpg"
+        },
+        {
+            "title": "【150km】飛び癖がある奴は自転車で淡路島一周することはできるのか？【アワイチ】",
+            "video": "https://www.youtube.com/watch?v=l2zTyRSxT_Y",
+            "publishedAt": "2025-11-23T03:00:06Z",
+            "image": "https://i.ytimg.com/vi/l2zTyRSxT_Y/hqdefault.jpg"
+        },
+        {
+            "title": "【東京ドーム】因習村に入り込む臨場感がエグいお化け屋敷に挑戦してみた。【暗闇婚礼 蠢一族のお化け屋敷】",
+            "video": "https://www.youtube.com/watch?v=P_NjqNLA2e0",
+            "publishedAt": "2025-11-20T14:00:53Z",
+            "image": "https://i.ytimg.com/vi/P_NjqNLA2e0/hqdefault.jpg"
+        },
+        {
+            "title": "原宿竹下通りを相方がジャック！？ #PQライブ",
+            "video": "https://www.youtube.com/watch?v=_AYDIJUnwpA",
+            "publishedAt": "2025-11-19T10:49:48Z",
+            "image": "https://i.ytimg.com/vi/_AYDIJUnwpA/hqdefault.jpg"
+        },
+        {
+            "title": "【緊急】ピーナッツくんが過去最高に緊張しているようです。",
+            "video": "https://www.youtube.com/watch?v=dXKQhFE5Asw",
+            "publishedAt": "2025-11-17T17:59:00Z",
+            "image": "https://i.ytimg.com/vi/dXKQhFE5Asw/hqdefault.jpg"
+        },
+        {
+            "title": "【5年ぶり】バズらせ屋ピーナッツくん原宿で認知度100%だよね？調査します！！！！",
+            "video": "https://www.youtube.com/watch?v=a2GLjv1rEX8",
+            "publishedAt": "2025-11-16T20:38:34Z",
+            "image": "https://i.ytimg.com/vi/a2GLjv1rEX8/hqdefault.jpg"
+        },
+        {
+            "title": "【針地獄】マッサージ中毒が拷問と話題のシャクティマットを買ってみた！！",
+            "video": "https://www.youtube.com/watch?v=mFtjX0jCgYk",
+            "publishedAt": "2025-11-08T15:40:32Z",
+            "image": "https://i.ytimg.com/vi/mFtjX0jCgYk/hqdefault.jpg"
+        },
+        {
+            "title": "【生放送】いつぞやぶりのゲーム実況に挑む８年目VTuber、その名はぽこピー。【HAUNTED PAWS】",
+            "video": "https://www.youtube.com/watch?v=1PcyrpPonsA",
+            "publishedAt": "2025-11-07T13:47:11Z",
+            "image": "https://i.ytimg.com/vi/1PcyrpPonsA/hqdefault.jpg"
+        },
+        {
+            "title": "相方が渋谷で巨大出現してるらしい。",
+            "video": "https://www.youtube.com/watch?v=fc3mMdLRzGM",
+            "publishedAt": "2025-11-04T11:51:54Z",
+            "image": "https://i.ytimg.com/vi/fc3mMdLRzGM/hqdefault.jpg"
+        },
+        {
+            "title": "ディズニー隠れミッキーVS渋谷のネズミどっちが先に見つけ出せるのか？",
+            "video": "https://www.youtube.com/watch?v=ef7AKFUILB0",
+            "publishedAt": "2025-11-02T12:28:39Z",
+            "image": "https://i.ytimg.com/vi/ef7AKFUILB0/hqdefault.jpg"
+        },
+        {
+            "title": "【衝撃】ダイソーに新展開！？デカすぎる店舗に特別に潜入してきました！！",
+            "video": "https://www.youtube.com/watch?v=tcWF39iKptQ",
+            "publishedAt": "2025-10-25T14:01:36Z",
+            "image": "https://i.ytimg.com/vi/tcWF39iKptQ/hqdefault.jpg"
+        },
+        {
+            "title": "【タコパ事変】令和の最新たこ焼き機焼き比べ大会を開催します！！【たこやきマイスターVS炎たこII】",
+            "video": "https://www.youtube.com/watch?v=4YfsuMBVzXU",
+            "publishedAt": "2025-10-20T08:06:33Z",
+            "image": "https://i.ytimg.com/vi/4YfsuMBVzXU/hqdefault.jpg"
+        },
+        {
+            "title": "【スゴすぎ】愛知県にウチらの遊園地ができてるんだけど！？【ラグナシア】",
+            "video": "https://www.youtube.com/watch?v=OyyyxopBye8",
+            "publishedAt": "2025-10-13T22:14:42Z",
+            "image": "https://i.ytimg.com/vi/OyyyxopBye8/hqdefault.jpg"
+        },
+        {
+            "title": "【プライム感謝祭】物欲ゼロが買い物する瞬間が1番気持ちいい説！！",
+            "video": "https://www.youtube.com/watch?v=v9_Gc2ogCc8",
+            "publishedAt": "2025-10-09T13:21:10Z",
+            "image": "https://i.ytimg.com/vi/v9_Gc2ogCc8/hqdefault.jpg"
+        },
+        {
+            "title": "【止まるな】YouTube狂いのVTuberに100連発で質問をぶつけてみた！！",
+            "video": "https://www.youtube.com/watch?v=KhNeKmm6qtE",
+            "publishedAt": "2025-10-05T18:49:52Z",
+            "image": "https://i.ytimg.com/vi/KhNeKmm6qtE/hqdefault.jpg"
+        },
+        {
+            "title": "【NGなし】VTuber歴８年なんでも答えてくれるピーナッツくん",
+            "video": "https://www.youtube.com/watch?v=xaB5NOpdDlI",
+            "publishedAt": "2025-10-04T05:10:49Z",
+            "image": "https://i.ytimg.com/vi/xaB5NOpdDlI/hqdefault.jpg"
+        },
+        {
+            "title": "【大好き】最近の100均、進化が止まらずヤバすぎる！！どこまで行くのぉおお！？【ダイソー seria スリコ スタプロ 購入品】",
+            "video": "https://www.youtube.com/watch?v=25HbT08rH_4",
+            "publishedAt": "2025-09-26T02:13:26Z",
+            "image": "https://i.ytimg.com/vi/25HbT08rH_4/hqdefault.jpg"
+        },
+        {
+            "title": "【生放送】ビビリ２匹を連れて、迷宮へ迷い込んじゃいましょうか。【 #マイクラ肝試し2025 】",
+            "video": "https://www.youtube.com/watch?v=WiYRV9L4n7A",
+            "publishedAt": "2025-09-24T12:28:44Z",
+            "image": "https://i.ytimg.com/vi/WiYRV9L4n7A/hqdefault.jpg"
+        },
+        {
+            "title": "本気で急いだら、お風呂は何分で入れるのか？",
+            "video": "https://www.youtube.com/watch?v=XkPuklVc5U4",
+            "publishedAt": "2025-09-18T17:13:20Z",
+            "image": "https://i.ytimg.com/vi/XkPuklVc5U4/hqdefault.jpg"
+        },
+        {
+            "title": "【名物】広島で40年愛される『蓬莱の天津丼』を絶対に食べたい！！！",
+            "video": "https://www.youtube.com/watch?v=pYTN5CJpvlo",
+            "publishedAt": "2025-09-14T19:27:46Z",
+            "image": "https://i.ytimg.com/vi/pYTN5CJpvlo/hqdefault.jpg"
+        },
+        {
+            "title": "【運命の地】集合場所を決めずにアムステルダムで出会うことはできるのか？",
+            "video": "https://www.youtube.com/watch?v=Gsuy-pgmxKs",
+            "publishedAt": "2025-09-11T10:24:09Z",
+            "image": "https://i.ytimg.com/vi/Gsuy-pgmxKs/hqdefault.jpg"
+        },
+        {
+            "title": "【生放送】ぽこピーの夏休みおつかれサマー！！８月が終わる～～！！！",
+            "video": "https://www.youtube.com/watch?v=S5lb3N9JNvU",
+            "publishedAt": "2025-08-31T14:03:34Z",
+            "image": "https://i.ytimg.com/vi/S5lb3N9JNvU/hqdefault.jpg"
+        },
+        {
+            "title": "【ソロ旅】夢のイタリア旅行で水の都ベネチアへ行ったら絶景すぎて感動が止まらなかった！！【ヴェネチア vlog】",
+            "video": "https://www.youtube.com/watch?v=rAYva-IiFgs",
+            "publishedAt": "2025-08-31T11:00:06Z",
+            "image": "https://i.ytimg.com/vi/rAYva-IiFgs/hqdefault.jpg"
+        },
+        {
+            "title": "【終わるまで監禁】編集しないと出られない部屋に閉じ込められました。",
+            "video": "https://www.youtube.com/watch?v=9PGNgZCbj4E",
+            "publishedAt": "2025-08-29T12:00:06Z",
+            "image": "https://i.ytimg.com/vi/9PGNgZCbj4E/hqdefault.jpg"
+        },
+        {
+            "title": "【検証】西友って寒くない？",
+            "video": "https://www.youtube.com/watch?v=Os4w6nA_PJ4",
+            "publishedAt": "2025-08-17T14:58:42Z",
+            "image": "https://i.ytimg.com/vi/Os4w6nA_PJ4/hqdefault.jpg"
+        },
+        {
+            "title": "【早朝】寝起きで速攻、二郎系ラーメンを食べてみた",
+            "video": "https://www.youtube.com/watch?v=UCDBUbs7rBw",
+            "publishedAt": "2025-08-16T14:55:08Z",
+            "image": "https://i.ytimg.com/vi/UCDBUbs7rBw/hqdefault.jpg"
+        },
+        {
+            "title": "【ビーチ】琵琶湖デカすぎて海と見分けつかない説",
+            "video": "https://www.youtube.com/watch?v=CnouMa6HLTM",
+            "publishedAt": "2025-08-15T16:17:48Z",
+            "image": "https://i.ytimg.com/vi/CnouMa6HLTM/hqdefault.jpg"
+        },
+        {
+            "title": "【貸切り】大都会で安息の地を探せ！個室-1グランプリ！",
+            "video": "https://www.youtube.com/watch?v=yXtDAis5bDI",
+            "publishedAt": "2025-08-14T14:54:21Z",
+            "image": "https://i.ytimg.com/vi/yXtDAis5bDI/hqdefault.jpg"
+        },
+        {
+            "title": "なぜ僕は逆張りをしてしまうのか？",
+            "video": "https://www.youtube.com/watch?v=Gh6gNcWmh88",
+            "publishedAt": "2025-08-13T14:48:07Z",
+            "image": "https://i.ytimg.com/vi/Gh6gNcWmh88/hqdefault.jpg"
+        },
+        {
+            "title": "コンビ歴７年、責任を押し付け合う醜い争いをご覧ください。【HOLE】",
+            "video": "https://www.youtube.com/watch?v=fYgdpycAP1k",
+            "publishedAt": "2025-08-12T14:32:58Z",
+            "image": "https://i.ytimg.com/vi/fYgdpycAP1k/hqdefault.jpg"
+        },
+        {
+            "title": "１番くじのラストワン賞を最小回数で引いてこい！！！",
+            "video": "https://www.youtube.com/watch?v=k0LPz37fEhg",
+            "publishedAt": "2025-08-11T14:46:45Z",
+            "image": "https://i.ytimg.com/vi/k0LPz37fEhg/hqdefault.jpg"
+        },
+        {
+            "title": "【夏到来】ドンキで1万円分の打ち上げ花火を買ったら気持ち良すぎた！！",
+            "video": "https://www.youtube.com/watch?v=YaxjktpAdPs",
+            "publishedAt": "2025-08-01T13:47:31Z",
+            "image": "https://i.ytimg.com/vi/YaxjktpAdPs/hqdefault.jpg"
+        },
+        {
+            "title": "【うまトマ】この夏、牛丼屋のサブメニューが盛り上がってるので食べ比べます！！！！",
+            "video": "https://www.youtube.com/watch?v=UcZI5zYuiJs",
+            "publishedAt": "2025-07-30T17:19:27Z",
+            "image": "https://i.ytimg.com/vi/UcZI5zYuiJs/hqdefault.jpg"
+        },
+        {
+            "title": "【話題】人間の恐怖症が詰め込まれた\"恐怖心展\"へ行ってきました。",
+            "video": "https://www.youtube.com/watch?v=0IgXHB08S4E",
+            "publishedAt": "2025-07-25T12:00:02Z",
+            "image": "https://i.ytimg.com/vi/0IgXHB08S4E/hqdefault.jpg"
+        },
+        {
+            "title": "【念願】渾身のゲリラで手に入れたSwitch2を大開封！！マリオカートワールドで遊ぶぞ！！！",
+            "video": "https://www.youtube.com/watch?v=ndlpp_2wHkc",
+            "publishedAt": "2025-07-20T14:24:23Z",
+            "image": "https://i.ytimg.com/vi/ndlpp_2wHkc/hqdefault.jpg"
+        },
+        {
+            "title": "え？うちらの目撃情報が出てるってマジ？",
+            "video": "https://www.youtube.com/watch?v=R2HqB2fW9ZM",
+            "publishedAt": "2025-07-18T11:01:01Z",
+            "image": "https://i.ytimg.com/vi/R2HqB2fW9ZM/hqdefault.jpg"
+        },
+        {
+            "title": "【急げ】今すぐ買いたいamazonプライムデー20選！！年1の特大セールだ！！",
+            "video": "https://www.youtube.com/watch?v=PCqCkHtzUs8",
+            "publishedAt": "2025-07-14T02:09:56Z",
+            "image": "https://i.ytimg.com/vi/PCqCkHtzUs8/hqdefault.jpg"
+        },
+        {
+            "title": "【即完売】入手困難なSwitch2をゲリラ販売で手に入れろ！！！",
+            "video": "https://www.youtube.com/watch?v=0M9YoRXsNBE",
+            "publishedAt": "2025-07-09T12:30:06Z",
+            "image": "https://i.ytimg.com/vi/0M9YoRXsNBE/hqdefault.jpg"
+        },
+        {
+            "title": "【もう半年？】2025上半期マストバイ！後悔しない20アイテム一挙紹介！！",
+            "video": "https://www.youtube.com/watch?v=6uaKOSIWETM",
+            "publishedAt": "2025-07-04T16:13:12Z",
+            "image": "https://i.ytimg.com/vi/6uaKOSIWETM/hqdefault.jpg"
+        },
+        {
+            "title": "【ついに】予約困難なニンテンドーミュージアムへ潜入しました！！",
+            "video": "https://www.youtube.com/watch?v=rX8seaLKmkY",
+            "publishedAt": "2025-06-27T01:59:51Z",
+            "image": "https://i.ytimg.com/vi/rX8seaLKmkY/hqdefault.jpg"
+        },
+        {
+            "title": "【中華】名古屋の超名店『味仙』で腹パンになるまで食べてきました！！",
+            "video": "https://www.youtube.com/watch?v=UUMb3i0dAC8",
+            "publishedAt": "2025-06-19T05:30:15Z",
+            "image": "https://i.ytimg.com/vi/UUMb3i0dAC8/hqdefault.jpg"
+        },
+        {
+            "title": "【ドッキリ】コラボカフェのメニューが全部手作りにすり替わってたら気づくのか？",
+            "video": "https://www.youtube.com/watch?v=ncE8RgFN0EE",
+            "publishedAt": "2025-06-13T02:39:32Z",
+            "image": "https://i.ytimg.com/vi/ncE8RgFN0EE/hqdefault.jpg"
+        },
+        {
+            "title": "【新発売】あのスタバから超激辛フラペチーノが発売！？萌え声VTuberが挑みます。",
+            "video": "https://www.youtube.com/watch?v=z_YDdX4THJw",
+            "publishedAt": "2025-06-06T15:13:06Z",
+            "image": "https://i.ytimg.com/vi/z_YDdX4THJw/hqdefault.jpg"
+        },
+        {
+            "title": "【禁断】学生時代に食べてたパンの１位を決めようじゃないか！！！【青春パン1-グランプリ】",
+            "video": "https://www.youtube.com/watch?v=RYSJZkjgzAc",
+            "publishedAt": "2025-06-04T19:44:58Z",
+            "image": "https://i.ytimg.com/vi/RYSJZkjgzAc/hqdefault.jpg"
+        },
+        {
+            "title": "【プロ】ラッパーはリズム天国一発でクリアできるのか？",
+            "video": "https://www.youtube.com/watch?v=N4SOz7O9aiQ",
+            "publishedAt": "2025-05-29T13:54:43Z",
+            "image": "https://i.ytimg.com/vi/N4SOz7O9aiQ/hqdefault.jpg"
+        },
+        {
+            "title": "【ガブ飲み】カルピス飲み放題！？部屋中カルピスだらけのホテルに泊まってみた！！",
+            "video": "https://www.youtube.com/watch?v=NVMgV2-bDls",
+            "publishedAt": "2025-05-24T13:30:18Z",
+            "image": "https://i.ytimg.com/vi/NVMgV2-bDls/hqdefault.jpg"
+        },
+        {
+            "title": "【ヤバ】世界最大級の無印良品へ行ったら巨大すぎて爆買い欲が抑えられません！！！",
+            "video": "https://www.youtube.com/watch?v=h2BlrvPTD7g",
+            "publishedAt": "2025-05-21T15:10:00Z",
+            "image": "https://i.ytimg.com/vi/h2BlrvPTD7g/hqdefault.jpg"
+        },
+        {
+            "title": "秋田の宿で起きた、不可解すぎる体験を聞いてください。",
+            "video": "https://www.youtube.com/watch?v=zoYI0cTfGtk",
+            "publishedAt": "2025-05-17T16:01:35Z",
+            "image": "https://i.ytimg.com/vi/zoYI0cTfGtk/hqdefault.jpg"
+        },
+        {
+            "title": "【え？】鮭ちっさ！！噂の秋田の『ぼだっこ弁当』食べてみた。",
+            "video": "https://www.youtube.com/watch?v=zyS4D3t2bTg",
+            "publishedAt": "2025-05-14T12:54:57Z",
+            "image": "https://i.ytimg.com/vi/zyS4D3t2bTg/hqdefault.jpg"
+        },
+        {
+            "title": "GWだああ！！愛すべき恋愛ゲーム『１２歳。』実況やるぞ！！！！！＃4",
+            "video": "https://www.youtube.com/watch?v=mJoxfgr5wtA",
+            "publishedAt": "2025-05-06T14:10:27Z",
+            "image": "https://i.ytimg.com/vi/mJoxfgr5wtA/hqdefault.jpg"
+        },
+        {
+            "title": "【過酷】東京で24時間所持金ゼロで過ごすことはできるのか？",
+            "video": "https://www.youtube.com/watch?v=sJFjQeIh_yQ",
+            "publishedAt": "2025-05-06T08:00:06Z",
+            "image": "https://i.ytimg.com/vi/sJFjQeIh_yQ/hqdefault.jpg"
+        },
+        {
+            "title": "GWだああ！！愛すべき恋愛ゲーム『１２歳。』実況やるぞ！！！！！＃3",
+            "video": "https://www.youtube.com/watch?v=uDjGtgQ9hfU",
+            "publishedAt": "2025-05-05T14:39:18Z",
+            "image": "https://i.ytimg.com/vi/uDjGtgQ9hfU/hqdefault.jpg"
+        },
+        {
+            "title": "GWだああ！！愛すべき恋愛ゲーム『１２歳。』実況やるぞ！！！！！＃２",
+            "video": "https://www.youtube.com/watch?v=DE6Z_UNVFRk",
+            "publishedAt": "2025-05-03T15:25:27Z",
+            "image": "https://i.ytimg.com/vi/DE6Z_UNVFRk/hqdefault.jpg"
+        },
+        {
+            "title": "GWだああ！！愛すべき恋愛ゲーム『１２歳。』実況やるぞ！！！！！",
+            "video": "https://www.youtube.com/watch?v=VNyiSekLla8",
+            "publishedAt": "2025-05-02T15:38:56Z",
+            "image": "https://i.ytimg.com/vi/VNyiSekLla8/hqdefault.jpg"
+        },
+        {
+            "title": "【生放送】いまさら脱出できるまで終わらない８番出口～リベンジ～",
+            "video": "https://www.youtube.com/watch?v=YH5OWj-FZko",
+            "publishedAt": "2025-04-29T13:07:13Z",
+            "image": "https://i.ytimg.com/vi/YH5OWj-FZko/hqdefault.jpg"
+        },
+        {
+            "title": "相方 or たまごっち、どっちを助けるのか？",
+            "video": "https://www.youtube.com/watch?v=TVh-71o5oQE",
+            "publishedAt": "2025-04-28T11:00:56Z",
+            "image": "https://i.ytimg.com/vi/TVh-71o5oQE/hqdefault.jpg"
+        },
+        {
+            "title": "８番出口って知ってる？",
+            "video": "https://www.youtube.com/watch?v=KgU_CaQEoaw",
+            "publishedAt": "2025-04-23T07:20:39Z",
+            "image": "https://i.ytimg.com/vi/KgU_CaQEoaw/hqdefault.jpg"
+        },
+        {
+            "title": "大自然を見ながら\"チェアリング\"したら至高の時間ができました！！",
+            "video": "https://www.youtube.com/watch?v=9J6WhUs0JZo",
+            "publishedAt": "2025-04-17T00:52:36Z",
+            "image": "https://i.ytimg.com/vi/9J6WhUs0JZo/hqdefault.jpg"
+        },
+        {
+            "title": "沖縄は花粉が無いって本当？\"くしゃみ\"をしたら即帰宅！！",
+            "video": "https://www.youtube.com/watch?v=fLDrZyITZRc",
+            "publishedAt": "2025-04-14T12:39:47Z",
+            "image": "https://i.ytimg.com/vi/fLDrZyITZRc/hqdefault.jpg"
+        },
+        {
+            "title": "新しいこと、始めます。",
+            "video": "https://www.youtube.com/watch?v=hP2wnj6AqOY",
+            "publishedAt": "2025-04-07T09:29:27Z",
+            "image": "https://i.ytimg.com/vi/hP2wnj6AqOY/hqdefault.jpg"
+        },
+        {
+            "title": "【やぁ！】100均が楽しすぎて爆裂トークが止まらない！！買い物日和だ🌸【ダイソー セリア 購入品】",
+            "video": "https://www.youtube.com/watch?v=P23Jmdm6ugc",
+            "publishedAt": "2025-04-04T21:34:42Z",
+            "image": "https://i.ytimg.com/vi/P23Jmdm6ugc/hqdefault.jpg"
+        },
+        {
+            "title": "人生初の『鼻うがい』をしたら宝石が出てきました。",
+            "video": "https://www.youtube.com/watch?v=Vm4Bevi-N2o",
+            "publishedAt": "2025-04-01T13:29:22Z",
+            "image": "https://i.ytimg.com/vi/Vm4Bevi-N2o/hqdefault.jpg"
+        },
+        {
+            "title": "【号泣】便秘VTuberが本格足つぼマッサージ体験してみた。",
+            "video": "https://www.youtube.com/watch?v=mK34jaJ6bnI",
+            "publishedAt": "2025-03-28T12:01:13Z",
+            "image": "https://i.ytimg.com/vi/mK34jaJ6bnI/hqdefault.jpg"
+        },
+        {
+            "title": "【格安】新潟でレトロ旅したら本物すぎてテンション爆上がりしました！！【vlog】",
+            "video": "https://www.youtube.com/watch?v=cS4dAt7_RMM",
+            "publishedAt": "2025-03-22T21:06:25Z",
+            "image": "https://i.ytimg.com/vi/cS4dAt7_RMM/hqdefault.jpg"
+        },
+        {
+            "title": "にじさんじがデュエマのカードになったらしいので先輩が開封します。",
+            "video": "https://www.youtube.com/watch?v=rh9bJ5fsBXI",
+            "publishedAt": "2025-03-21T15:58:43Z",
+            "image": "https://i.ytimg.com/vi/rh9bJ5fsBXI/hqdefault.jpg"
+        },
+        {
+            "title": "【念願】サウナーが本場フィンランドに上陸して本物のスモークサウナを味わってきました！！",
+            "video": "https://www.youtube.com/watch?v=7tdOfJRXVMA",
+            "publishedAt": "2025-03-13T12:17:06Z",
+            "image": "https://i.ytimg.com/vi/7tdOfJRXVMA/hqdefault.jpg"
+        },
+        {
+            "title": "【激バズり】日本一美味しいマクドナルド！？噂の庄内店を調査します！！！！【大阪】",
+            "video": "https://www.youtube.com/watch?v=r8fq4YN0o_Q",
+            "publishedAt": "2025-03-05T00:46:34Z",
+            "image": "https://i.ytimg.com/vi/r8fq4YN0o_Q/hqdefault.jpg"
+        },
+        {
+            "title": "【生放送】相方に緊急でドッキリを仕掛けよう",
+            "video": "https://www.youtube.com/watch?v=Vx73RUl-CU4",
+            "publishedAt": "2025-02-28T13:34:01Z",
+            "image": "https://i.ytimg.com/vi/Vx73RUl-CU4/hqdefault.jpg"
+        },
+        {
+            "title": "【１泊２日】デジタル依存症がスマホ・PC禁止で１人旅したら新しい世界が見えましたー。",
+            "video": "https://www.youtube.com/watch?v=zelXR40JUuo",
+            "publishedAt": "2025-02-26T15:56:25Z",
+            "image": "https://i.ytimg.com/vi/zelXR40JUuo/hqdefault.jpg"
+        },
+        {
+            "title": "脱毛モコピ",
+            "video": "https://www.youtube.com/watch?v=msXGtO71QiY",
+            "publishedAt": "2025-02-21T05:37:33Z",
+            "image": "https://i.ytimg.com/vi/msXGtO71QiY/hqdefault.jpg"
+        },
+        {
+            "title": "【限定】ふらっと買ったカップヌードルの新作が美味すぎたので全員に食べてほしい。【白味噌】",
+            "video": "https://www.youtube.com/watch?v=3N56vEuwJo8",
+            "publishedAt": "2025-02-16T14:42:42Z",
+            "image": "https://i.ytimg.com/vi/3N56vEuwJo8/hqdefault.jpg"
+        },
+        {
+            "title": "【ラップバトル】MCガチ恋ぽんぽこ VS MCぽんぽこ",
+            "video": "https://www.youtube.com/watch?v=24-t00rZ28o",
+            "publishedAt": "2025-02-14T13:50:26Z",
+            "image": "https://i.ytimg.com/vi/24-t00rZ28o/hqdefault.jpg"
+        },
+        {
+            "title": "【新店】スタイリッシュな王将！？生まれ変わった餃子の王将『OHSHO』へ行ってきました！！【中華】",
+            "video": "https://www.youtube.com/watch?v=lKukSb04Xsw",
+            "publishedAt": "2025-02-11T08:31:59Z",
+            "image": "https://i.ytimg.com/vi/lKukSb04Xsw/hqdefault.jpg"
+        },
+        {
+            "title": "名古屋の名店『味仙』裏メニュー！？激辛最上級のエイリアンに挑む萌え声VTuber！！！",
+            "video": "https://www.youtube.com/watch?v=KxQSrx2Z-0Q",
+            "publishedAt": "2025-02-08T17:30:05Z",
+            "image": "https://i.ytimg.com/vi/KxQSrx2Z-0Q/hqdefault.jpg"
+        },
+        {
+            "title": "【７周年】207歳の誕生日がやってきた！！みんなでお祝いパーティーだ！！",
+            "video": "https://www.youtube.com/watch?v=jtYQZ-YKH9o",
+            "publishedAt": "2025-02-02T14:59:56Z",
+            "image": "https://i.ytimg.com/vi/jtYQZ-YKH9o/hqdefault.jpg"
+        },
+        {
+            "title": "家中に散らばった外貨を両替してJAで買い物すっぞ！！！",
+            "video": "https://www.youtube.com/watch?v=TnufjrEzVJs",
+            "publishedAt": "2025-02-01T16:27:08Z",
+            "image": "https://i.ytimg.com/vi/TnufjrEzVJs/hqdefault.jpg"
+        },
+        {
+            "title": "【生放送】冬が終わるかと思いきや来週また寒くなるらしい…！！",
+            "video": "https://www.youtube.com/watch?v=gPCNIhhRcNI",
+            "publishedAt": "2025-01-31T13:06:50Z",
+            "image": "https://i.ytimg.com/vi/gPCNIhhRcNI/hqdefault.jpg"
+        },
+        {
+            "title": "【ベストバイ】2024年ガチで買ってよかった神商品２０選を紹介します！！",
+            "video": "https://www.youtube.com/watch?v=cegw5a74oYc",
+            "publishedAt": "2025-01-28T16:28:46Z",
+            "image": "https://i.ytimg.com/vi/cegw5a74oYc/hqdefault.jpg"
+        },
+        {
+            "title": "あいつ、どこへ行った？",
+            "video": "https://www.youtube.com/watch?v=72VGLNnZ3UY",
+            "publishedAt": "2025-01-25T06:43:29Z",
+            "image": "https://i.ytimg.com/vi/72VGLNnZ3UY/hqdefault.jpg"
+        },
+        {
+            "title": "ばっちゃんが言ってた、人間は信用するなって。【 #Vtuberバトルロワイアル5 】",
+            "video": "https://www.youtube.com/watch?v=ERpxvqsab30",
+            "publishedAt": "2025-01-21T13:20:36Z",
+            "image": "https://i.ytimg.com/vi/ERpxvqsab30/hqdefault.jpg"
+        },
+        {
+            "title": "【弾丸】オーロラを探しに北欧フィンランドに上陸しました。【ロヴァニエミ】",
+            "video": "https://www.youtube.com/watch?v=md3sEMC07S4",
+            "publishedAt": "2025-01-19T16:00:42Z",
+            "image": "https://i.ytimg.com/vi/md3sEMC07S4/hqdefault.jpg"
+        },
+        {
+            "title": "【破格】3000円福袋が10万円分！？闇すぎるヴィレヴァンのアウトレット福袋を今年も買ってしまいました…。【福袋2025】",
+            "video": "https://www.youtube.com/watch?v=wDTqx7DwmpA",
+            "publishedAt": "2025-01-14T09:15:02Z",
+            "image": "https://i.ytimg.com/vi/wDTqx7DwmpA/hqdefault.jpg"
+        },
+        {
+            "title": "【豪快】福袋大好きVTuberが購入した2025年の福袋10選大開封祭りだーー！！！",
+            "video": "https://www.youtube.com/watch?v=x5T0YJ5hHwY",
+            "publishedAt": "2025-01-11T12:21:37Z",
+            "image": "https://i.ytimg.com/vi/x5T0YJ5hHwY/hqdefault.jpg"
+        },
+        {
+            "title": "さっそくご報告！？今年の計画を一挙大公開！！！！",
+            "video": "https://www.youtube.com/watch?v=9zPiiz8tMFw",
+            "publishedAt": "2025-01-07T09:03:25Z",
+            "image": "https://i.ytimg.com/vi/9zPiiz8tMFw/hqdefault.jpg"
+        }
+    ];
+
+    const dreamingData = [
+        {
+            "title": "#37 愛してやまない『ズートピア２』がついに上映開始されました！！",
+            "video": "https://www.youtube.com/watch?v=jvAr8VqaVZo",
+            "publishedAt": "2025-12-14T19:30:10Z",
+            "image": "https://i.ytimg.com/vi/jvAr8VqaVZo/hqdefault.jpg"
+        },
+        {
+            "title": "#36 今年１番観たYouTubeって何？",
+            "video": "https://www.youtube.com/watch?v=6zC1jPuzbok",
+            "publishedAt": "2025-12-07T17:46:26Z",
+            "image": "https://i.ytimg.com/vi/6zC1jPuzbok/hqdefault.jpg"
+        },
+        {
+            "title": "#35 年末商戦はじまりました。リサーチ気張りましょう。",
+            "video": "https://www.youtube.com/watch?v=imzNNYrdOcE",
+            "publishedAt": "2025-12-01T02:46:39Z",
+            "image": "https://i.ytimg.com/vi/imzNNYrdOcE/hqdefault.jpg"
+        },
+        {
+            "title": "#34 全財産をかけたライブ\"PQ\"を終えました",
+            "video": "https://www.youtube.com/watch?v=uEV9zSym2qs",
+            "publishedAt": "2025-11-24T08:42:16Z",
+            "image": "https://i.ytimg.com/vi/uEV9zSym2qs/hqdefault.jpg"
+        },
+        {
+            "title": "【番外編】お蔵入りにしようかと思ったけどやっぱり公開しよう",
+            "video": "https://www.youtube.com/watch?v=lS8FefIM5ZI",
+            "publishedAt": "2025-11-21T17:30:35Z",
+            "image": "https://i.ytimg.com/vi/lS8FefIM5ZI/hqdefault.jpg"
+        },
+        {
+            "title": "#33 グッズ制作の裏側を語らせてほしい",
+            "video": "https://www.youtube.com/watch?v=GudQ-E3VXgs",
+            "publishedAt": "2025-11-16T22:19:26Z",
+            "image": "https://i.ytimg.com/vi/GudQ-E3VXgs/hqdefault.jpg"
+        },
+        {
+            "title": "#32 VTuberの配信画面はアートである。",
+            "video": "https://www.youtube.com/watch?v=GYlQTN5Juac",
+            "publishedAt": "2025-11-09T16:08:33Z",
+            "image": "https://i.ytimg.com/vi/GYlQTN5Juac/hqdefault.jpg"
+        },
+        {
+            "title": "#31 天気予報は見ない方がいいのかもしれない",
+            "video": "https://www.youtube.com/watch?v=thm0gL1rvtg",
+            "publishedAt": "2025-11-03T03:12:17Z",
+            "image": "https://i.ytimg.com/vi/thm0gL1rvtg/hqdefault.jpg"
+        },
+        {
+            "title": "#30 牛丼屋で未来の自分に出会った話",
+            "video": "https://www.youtube.com/watch?v=xwRWkWuWApk",
+            "publishedAt": "2025-10-26T15:08:24Z",
+            "image": "https://i.ytimg.com/vi/xwRWkWuWApk/hqdefault.jpg"
+        },
+        {
+            "title": "#29  ラップバトルに挑戦してきたピーナッツくん",
+            "video": "https://www.youtube.com/watch?v=stKuBlOIh1I",
+            "publishedAt": "2025-10-19T15:28:24Z",
+            "image": "https://i.ytimg.com/vi/stKuBlOIh1I/hqdefault.jpg"
+        },
+        {
+            "title": "#28 遊園地の巨大合コンが大当たりしてるらしい。",
+            "video": "https://www.youtube.com/watch?v=aHTSzcyOAlQ",
+            "publishedAt": "2025-10-12T15:10:12Z",
+            "image": "https://i.ytimg.com/vi/aHTSzcyOAlQ/hqdefault.jpg"
+        },
+        {
+            "title": "#27 友達がマイホームを手に入れた",
+            "video": "https://www.youtube.com/watch?v=KP262PCyZso",
+            "publishedAt": "2025-10-06T15:47:38Z",
+            "image": "https://i.ytimg.com/vi/KP262PCyZso/hqdefault.jpg"
+        },
+        {
+            "title": "#26 ダイソー公式キャラ「だいぞうくん」が誕生したらしい",
+            "video": "https://www.youtube.com/watch?v=DGPS9bl7DUA",
+            "publishedAt": "2025-09-28T16:20:58Z",
+            "image": "https://i.ytimg.com/vi/DGPS9bl7DUA/hqdefault.jpg"
+        },
+        {
+            "title": "#25 『メロい』ってなんなん？",
+            "video": "https://www.youtube.com/watch?v=lZvT2MUblns",
+            "publishedAt": "2025-09-21T15:10:29Z",
+            "image": "https://i.ytimg.com/vi/lZvT2MUblns/hqdefault.jpg"
+        },
+        {
+            "title": "#24 『地獄の薬』と呼ばれる口内炎の薬を塗ってみた。",
+            "video": "https://www.youtube.com/watch?v=jxG0PFsJ-jg",
+            "publishedAt": "2025-09-14T15:35:15Z",
+            "image": "https://i.ytimg.com/vi/jxG0PFsJ-jg/hqdefault.jpg"
+        },
+        {
+            "title": "#23 おばあちゃん VS 証明写真",
+            "video": "https://www.youtube.com/watch?v=6tLdUGyypyk",
+            "publishedAt": "2025-09-07T15:00:08Z",
+            "image": "https://i.ytimg.com/vi/6tLdUGyypyk/hqdefault.jpg"
+        },
+        {
+            "title": "#22 『平成一桁ガチババア』に物申す！！！",
+            "video": "https://www.youtube.com/watch?v=fh8gwEHOnP0",
+            "publishedAt": "2025-08-31T15:01:14Z",
+            "image": "https://i.ytimg.com/vi/fh8gwEHOnP0/hqdefault.jpg"
+        },
+        {
+            "title": "#21 アルバムリリース直後の胸騒ぎ",
+            "video": "https://www.youtube.com/watch?v=5gAH9fdTmUI",
+            "publishedAt": "2025-08-24T15:00:08Z",
+            "image": "https://i.ytimg.com/vi/5gAH9fdTmUI/hqdefault.jpg"
+        },
+        {
+            "title": "#20 活動歴7年が語るYouTubeの恐ろしさ",
+            "video": "https://www.youtube.com/watch?v=mjG0qBAqwIM",
+            "publishedAt": "2025-08-17T15:56:47Z",
+            "image": "https://i.ytimg.com/vi/mjG0qBAqwIM/hqdefault.jpg"
+        },
+        {
+            "title": "#19 パチンコ行ってきた",
+            "video": "https://www.youtube.com/watch?v=MSkju00Q_lI",
+            "publishedAt": "2025-08-10T15:00:40Z",
+            "image": "https://i.ytimg.com/vi/MSkju00Q_lI/hqdefault.jpg"
+        },
+        {
+            "title": "#18 新しい趣味の扉が開いたかもしれない",
+            "video": "https://www.youtube.com/watch?v=WmlsajCAuII",
+            "publishedAt": "2025-08-03T15:00:49Z",
+            "image": "https://i.ytimg.com/vi/WmlsajCAuII/hqdefault.jpg"
+        },
+        {
+            "title": "#17 SNSで他人と自分を比べてしまうことってある？",
+            "video": "https://www.youtube.com/watch?v=6tgSOwHoB38",
+            "publishedAt": "2025-07-27T15:00:17Z",
+            "image": "https://i.ytimg.com/vi/6tgSOwHoB38/hqdefault.jpg"
+        },
+        {
+            "title": "#16  鬼滅の映画が最高すぎて感情が止まらない",
+            "video": "https://www.youtube.com/watch?v=-fRA1CvuPXM",
+            "publishedAt": "2025-07-20T15:00:02Z",
+            "image": "https://i.ytimg.com/vi/-fRA1CvuPXM/hqdefault.jpg"
+        },
+        {
+            "title": "#15 トラブルシューターぽんぽこ",
+            "video": "https://www.youtube.com/watch?v=CzsaUKvQG90",
+            "publishedAt": "2025-07-13T15:00:31Z",
+            "image": "https://i.ytimg.com/vi/CzsaUKvQG90/hqdefault.jpg"
+        },
+        {
+            "title": "#14 ロイホのコース料理を食べてみた",
+            "video": "https://www.youtube.com/watch?v=NcAc_H1Byx8",
+            "publishedAt": "2025-07-06T15:00:40Z",
+            "image": "https://i.ytimg.com/vi/NcAc_H1Byx8/hqdefault.jpg"
+        },
+        {
+            "title": "#13 今1番おもしろいアニメ\"鬼滅の刃\"",
+            "video": "https://www.youtube.com/watch?v=RVHL-hiSB4Y",
+            "publishedAt": "2025-06-29T15:00:45Z",
+            "image": "https://i.ytimg.com/vi/RVHL-hiSB4Y/hqdefault.jpg"
+        },
+        {
+            "title": "#12 初めてインスタで有名な美容師さんを予約した",
+            "video": "https://www.youtube.com/watch?v=F0uzMF9A3H0",
+            "publishedAt": "2025-06-22T15:00:19Z",
+            "image": "https://i.ytimg.com/vi/F0uzMF9A3H0/hqdefault.jpg"
+        },
+        {
+            "title": "#11 Chat GPTに存在意義を脅かされている",
+            "video": "https://www.youtube.com/watch?v=UGzod1BXfcI",
+            "publishedAt": "2025-06-15T15:00:45Z",
+            "image": "https://i.ytimg.com/vi/UGzod1BXfcI/hqdefault.jpg"
+        },
+        {
+            "title": "#10 ベビーミッキーをなぜか好きになれなかった",
+            "video": "https://www.youtube.com/watch?v=IpKoloW2Ssk",
+            "publishedAt": "2025-06-08T16:24:53Z",
+            "image": "https://i.ytimg.com/vi/IpKoloW2Ssk/hqdefault.jpg"
+        },
+        {
+            "title": "#9   \"生乳\"って読める？",
+            "video": "https://www.youtube.com/watch?v=ktwUAZWUAfQ",
+            "publishedAt": "2025-06-01T15:01:15Z",
+            "image": "https://i.ytimg.com/vi/ktwUAZWUAfQ/hqdefault.jpg"
+        },
+        {
+            "title": "#8 リモート打ち合わせってどうしてる？",
+            "video": "https://www.youtube.com/watch?v=bsQKAsIwXuk",
+            "publishedAt": "2025-05-25T15:18:36Z",
+            "image": "https://i.ytimg.com/vi/bsQKAsIwXuk/hqdefault.jpg"
+        },
+        {
+            "title": "#7 原宿の人がここ数年で変わりまくっている",
+            "video": "https://www.youtube.com/watch?v=DsHOWGb9Olk",
+            "publishedAt": "2025-05-18T15:00:16Z",
+            "image": "https://i.ytimg.com/vi/DsHOWGb9Olk/hqdefault.jpg"
+        },
+        {
+            "title": "＃６ ピンチの時の対応力",
+            "video": "https://www.youtube.com/watch?v=En5zD5PgWZw",
+            "publishedAt": "2025-05-11T15:00:17Z",
+            "image": "https://i.ytimg.com/vi/En5zD5PgWZw/hqdefault.jpg"
+        },
+        {
+            "title": "#5 忙しいと暇どっちがいい？",
+            "video": "https://www.youtube.com/watch?v=Jm8pTmXSvUY",
+            "publishedAt": "2025-05-04T14:30:16Z",
+            "image": "https://i.ytimg.com/vi/Jm8pTmXSvUY/hqdefault.jpg"
+        },
+        {
+            "title": "#4 無印良品って安い？高い？",
+            "video": "https://www.youtube.com/watch?v=TEr2x9M0Y_A",
+            "publishedAt": "2025-04-27T15:00:41Z",
+            "image": "https://i.ytimg.com/vi/TEr2x9M0Y_A/hqdefault.jpg"
+        },
+        {
+            "title": "#3 霊能者に視てもらった",
+            "video": "https://www.youtube.com/watch?v=iS0CS_l6xwU",
+            "publishedAt": "2025-04-20T15:01:10Z",
+            "image": "https://i.ytimg.com/vi/iS0CS_l6xwU/hqdefault.jpg"
+        },
+        {
+            "title": "#２ 休日ってどう過ごす？",
+            "video": "https://www.youtube.com/watch?v=lBZRPu34t3U",
+            "publishedAt": "2025-04-13T15:01:07Z",
+            "image": "https://i.ytimg.com/vi/lBZRPu34t3U/hqdefault.jpg"
+        },
+        {
+            "title": "＃１タクシーで話しかけらたらどうする？",
+            "video": "https://www.youtube.com/watch?v=y9QQS1a1Mzs",
+            "publishedAt": "2025-04-07T09:29:53Z",
+            "image": "https://i.ytimg.com/vi/y9QQS1a1Mzs/hqdefault.jpg"
+        }
+    ];
+
+    // Tab switching functionality
+    document.addEventListener("DOMContentLoaded", () => {
+        const tabs = document.querySelectorAll('.tab');
+        const tabContents = document.querySelectorAll('.tab-content');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const tabName = tab.dataset.tab;
+
+                // Deactivate all tabs
+                tabs.forEach(t => t.classList.remove('tab-active'));
+                tabContents.forEach(tc => tc.classList.remove('tab-content-active'));
+
+                // Activate clicked tab
+                tab.classList.add('tab-active');
+                document.getElementById(`${tabName}-content`).classList.add('tab-content-active');
+            });
+        });
+
+        // Initial display: Generate main channel cards
+        renderCards('main-cards', mainData);
+    });
+
+    /**
+     * Generate and display video cards
+     * @param {string} containerId - Card container ID
+     * @param {Array} data - Video data array
+     * @param {boolean} enableCopy - Enable title copy功能 (default: true)
+     */
+    function renderCards(containerId, data, enableCopy = true) {
+        const container = document.getElementById(containerId);
+        container.innerHTML = '';
+
+        if (data.length === 0) {
+            container.innerHTML = '<p>No data available.</p>';
+            return;
+        }
+
+        data.forEach(record => {
+            const card = createCardComponent(record.title, record.image, record.video);
+
+            // Disable copy function for dreaming tab
+            if (!enableCopy) {
+                const titleElement = card.querySelector('.title');
+                if (titleElement) {
+                    titleElement.onclick = null;
+                    titleElement.style.cursor = 'default';
+                    const copyIcon = titleElement.querySelector('.material-icons');
+                    if (copyIcon) {
+                        copyIcon.style.display = 'none';
+                    }
+                }
+            }
+
+            container.appendChild(card);
+        });
+
+        // Add dummy card for 3-column layout adjustment
+        if (data.length % 3 === 2) {
+            const dummyCard = createDummyCardComponent();
+            container.appendChild(dummyCard);
+        }
+    }
+
+    // Load @pokopeadreaming cards when tab is clicked (lazy loading)
+    document.querySelector('[data-tab="dreaming"]').addEventListener('click', () => {
+        const dreamingCards = document.getElementById('dreaming-cards');
+        if (dreamingCards.innerHTML === '') {
+            renderCards('dreaming-cards', dreamingData, false);  // Disable copy function
+        }
+    }, { once: true });
+</script>
+</body>
+
+</html>

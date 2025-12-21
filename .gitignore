@@ -1,2 +1,6 @@
 HOW_TO_UPDATE.md
 .DS_Store
+output/
+
+scripts/__pycache__/
+
